@@ -25,7 +25,7 @@ export const Contact = () => {
 
         emailjs.send(serviceId, templateId, templateParams, publicKey).then(
   (response) => {
-    toast.success('Message sent')
+    toast.success('Message sent!')
     setName('');
     setEmail('');
     setMessage('');
